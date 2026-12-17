@@ -690,7 +690,7 @@ def convert_to_scratch_project(parsed_data)
       "meta" => {
         "semver" => "3.0.0",
         "vm" => "0.2.0",
-        "agent" => "",
+        "agent" => "Parses",
         "platform" => {
           "name" => "Parses.rb",
           "url" => "http://new-programmist.github.io/Parses"
