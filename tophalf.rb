@@ -692,12 +692,8 @@ def convert_to_scratch_project(parsed_data)
         "vm" => "0.2.0",
         "agent" => "",
         "platform" => {
-          "name" => "TurboWarp",
-          "url" => "https://turbowarp.org/"
-        },
-        "parser" => {
-          "name" => "tiiima parses.rb",
-          "url" => "file://~/parses.rb"
+          "name" => "Parses.rb",
+          "url" => "http://new-programmist.github.io/Parses"
         }
       }
     })
